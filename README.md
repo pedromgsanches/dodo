@@ -1,3 +1,20 @@
+```text
+         _\|/_
+       ,'  |  `.
+      /  ,---.  \__,.--------.._
+     |  ( (@) )   _.-'          ``-.
+     |   `---'  ,'                  `.
+     |         /-._________          \
+      \       ;           ``--.__     \
+       `.     |                  `-.   |
+         `-.__|                     `. |
+                \                    | |
+                 `.                 ,' |
+                   `-._          _,'  ,'
+                       ``--...--''  ,'
+                                   '
+```
+
 # DoDo
 
 A minimalist terminal TODO manager. Two priority lists, one keystroke per action, plain-text files you can read and edit anywhere.
